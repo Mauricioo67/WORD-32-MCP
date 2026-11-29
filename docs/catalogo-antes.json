@@ -1,0 +1,3445 @@
+[
+  {
+    "nombre": "alt_text_set",
+    "descripcion": "Fija el texto alternativo de las imagenes (accesibilidad y APA 7). Sin index, se aplica a todas.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "index": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "floating": {
+          "type": "boolean"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "autocorrect_set",
+    "descripcion": "Activa o desactiva el corrector automatico de Word. Recomendado enable=false antes de escribir texto academico (citas, comillas, anos).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "enable": {
+          "type": "boolean"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "enable"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "bibliography_insert",
+    "descripcion": "Inserta la bibliografia automatica al final del documento (campo BIBLIOGRAPHY).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "style": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "bookmark_exists",
+    "descripcion": "Verifica si un marcador existe en el documento.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "bookmark_insert",
+    "descripcion": "Inserta un marcador (bookmark) en la posición del cursor.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "caption_insert",
+    "descripcion": "Inserta un epigrafe numerado (Tabla 1, Figura 1) con titulo. label: Tabla o Figura.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "label": {
+          "type": "string",
+          "enum": [
+            "Tabla",
+            "Figura"
+          ]
+        },
+        "text": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "cell_format",
+    "descripcion": "Aplica formato a una celda: backgroundColor (#RRGGBB), alignment (left|center|right|justify), width, height, bold, italic, fontSize.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "table": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "row": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "col": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "backgroundColor": {
+          "type": "string"
+        },
+        "alignment": {
+          "type": "string",
+          "enum": [
+            "left",
+            "center",
+            "right",
+            "justify"
+          ]
+        },
+        "width": {
+          "type": "number"
+        },
+        "height": {
+          "type": "number"
+        },
+        "bold": {
+          "type": "boolean"
+        },
+        "italic": {
+          "type": "boolean"
+        },
+        "fontSize": {
+          "type": "number"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "row",
+        "col"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "cell_merge",
+    "descripcion": "Fusiona celdas en la tabla desde (row1,col1) hasta (row2,col2).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "table": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "row1": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "col1": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "row2": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "col2": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "row1",
+        "col1",
+        "row2",
+        "col2"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "chart_insert",
+    "descripcion": "Inserta un grafico nativo de Word con datos. type: column|bar|line|pie|area|doughnut|scatter|radar. categories: etiquetas del eje X. series: [{name, values}]. title opcional.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "column",
+            "bar",
+            "line",
+            "pie",
+            "area",
+            "doughnut",
+            "scatter",
+            "radar"
+          ]
+        },
+        "categories": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "series": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "values": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              }
+            },
+            "required": [
+              "name",
+              "values"
+            ]
+          }
+        },
+        "title": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "categories",
+        "series"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "citation_insert",
+    "descripcion": "Inserta una cita en el cursor usando una fuente registrada (campo CITATION).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "tag": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "tag"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "column_set",
+    "descripcion": "Configura el numero de columnas de texto en la seccion (1-5).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "count": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "equalWidth": {
+          "type": "boolean"
+        },
+        "spacing": {
+          "type": "number"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "count"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "comment_add",
+    "descripcion": "Anade un comentario en la posicion del cursor.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "comment_delete",
+    "descripcion": "Elimina un comentario por indice, o todos si no se especifica indice.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "index": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "comment_list",
+    "descripcion": "Lista todos los comentarios del documento.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "cross_reference_insert",
+    "descripcion": "Inserta una referencia cruzada al cursor: mode \"reference\" (numero), \"page\" (pagina) o \"text\". target: texto del epigrafe, o bookmark explicito.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "default": "reference",
+          "type": "string",
+          "enum": [
+            "reference",
+            "page",
+            "text"
+          ]
+        },
+        "target": {
+          "type": "string"
+        },
+        "bookmark": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "cross_reference_list",
+    "descripcion": "Lista los epigrafes (Tabla/Figura) del documento y los marcadores disponibles como destino de referencias cruzadas.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "cursor_after_last_table",
+    "descripcion": "Coloca el cursor justo después de la última tabla del documento (útil para seguir escribiendo tras insertar una tabla).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "diagnose",
+    "descripcion": "Devuelve el diagnóstico del entorno: si encuentra Word, su ruta, arquitectura (32/64 bits), el PowerShell que usaría y el estado del puente.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "document_activate",
+    "descripcion": "Activa un documento abierto por name o por index (1-based).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "index": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "document_batch",
+    "descripcion": "Ejecuta varias operaciones en una sola llamada. operations: [{command, args}] usando nombres de herramienta MCP. atomic=true agrupa todo en un solo registro de deshacer (un undo revierte el lote completo). stopOnError detiene al primer error. dryRun=true planifica sin ejecutar.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "operations": {
+          "minItems": 1,
+          "maxItems": 200,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "command": {
+                "type": "string"
+              },
+              "args": {
+                "type": "object",
+                "propertyNames": {
+                  "type": "string"
+                },
+                "additionalProperties": {}
+              }
+            },
+            "required": [
+              "command"
+            ]
+          }
+        },
+        "stopOnError": {
+          "default": false,
+          "type": "boolean"
+        },
+        "atomic": {
+          "default": false,
+          "type": "boolean"
+        },
+        "dryRun": {
+          "default": false,
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "operations"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "document_close",
+    "descripcion": "Cierra el documento activo. save=true guarda los cambios.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "save": {
+          "default": false,
+          "type": "boolean"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "document_compare",
+    "descripcion": "Compara el documento activo con otro archivo y devuelve el numero de cambios detectados.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "granularity": {
+          "type": "string",
+          "enum": [
+            "word",
+            "char"
+          ]
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "document_create",
+    "descripcion": "Crea un documento nuevo en blanco y lo activa. Si no se da nombre, Word lo guarda en el directorio desde donde se ejecutó el servidor y lo denomina Documento1, Documento2, etc.; si se pasa un nombre o ruta relativa, se guarda ahí con ese nombre.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "document_get_text",
+    "descripcion": "Obtiene todo el texto del documento activo (maxLength limita la respuesta).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "maxLength": {
+          "type": "integer",
+          "exclusiveMinimum": 0,
+          "maximum": 9007199254740991
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "document_headers_footers",
+    "descripcion": "Define el texto del encabezado y/o pie de página de la primera sección.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "header": {
+          "type": "string"
+        },
+        "footer": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "document_info",
+    "descripcion": "Devuelve estadísticas del documento activo: páginas, palabras, caracteres, tablas, imágenes, secciones.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "document_inspect",
+    "descripcion": "Elimina datos personales y metadatos del documento (autor, empresa, ruta) antes de entregarlo.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "document_list",
+    "descripcion": "Lista los documentos abiertos con su nombre, ruta y tamaño.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "document_merge",
+    "descripcion": "Inserta el contenido de otro documento (.docx) al final del documento activo.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "document_new_from_template",
+    "descripcion": "Crea un documento nuevo desde una plantilla (.dotx, .dot). path puede ser absoluta o relativa a donde se ejecuta el servidor.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "document_open",
+    "descripcion": "Abre un documento de Word existente. path puede ser absoluta o relativa a donde se ejecuta el servidor; timeoutMs opcional para archivos grandes.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "document_outline",
+    "descripcion": "Devuelve la jerarquia de encabezados del documento (nivel, pagina y texto). Util para verificar la estructura IMRyD.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "document_print",
+    "descripcion": "Imprime el documento activo. fromPage/toPage para rangos especificos. timeoutMs opcional.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "fromPage": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "toPage": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "document_properties",
+    "descripcion": "Lee o escribe metadatos del documento: title, author, subject, keywords.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "author": {
+          "type": "string"
+        },
+        "subject": {
+          "type": "string"
+        },
+        "keywords": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "document_save",
+    "descripcion": "Guarda el documento activo. path (opcional) + extensión define el formato (.docx, .doc, .pdf, .txt, .rtf, .html). Si es relativa, se guarda donde se ejecuta el servidor. timeoutMs opcional para exportaciones lentas.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "document_scroll",
+    "descripcion": "Desplaza la vista del documento activo en pantalla. direction: up|down, kind: small (lineas) | large (paginas).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "direction": {
+          "type": "string",
+          "enum": [
+            "up",
+            "down"
+          ]
+        },
+        "amount": {
+          "default": 1,
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        },
+        "kind": {
+          "default": "small",
+          "type": "string",
+          "enum": [
+            "small",
+            "large"
+          ]
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "direction"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "document_set_text",
+    "descripcion": "Reemplaza todo el contenido del documento activo con el texto dado.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "document_snapshot",
+    "descripcion": "Guarda una copia de seguridad del documento en path. Si ya estaba guardado, copia el archivo sin cambiar el documento activo; si no, lo guarda en esa ruta.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "field_insert",
+    "descripcion": "Inserta un campo: date, page, pages, filename, author, title, time, toc, o un campo personalizado con code.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "date",
+            "page",
+            "pages",
+            "filename",
+            "author",
+            "title",
+            "time",
+            "toc"
+          ]
+        },
+        "code": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "field_update_all",
+    "descripcion": "Actualiza todos los campos del documento (indice de contenidos, numeros de pagina, campos dinamicos).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "find_all",
+    "descripcion": "Devuelve todas las ocurrencias de un texto con su posicion (start/end). caseSensitive y wholeWord opcionales.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "find": {
+          "type": "string"
+        },
+        "caseSensitive": {
+          "type": "boolean"
+        },
+        "wholeWord": {
+          "type": "boolean"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "find"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "find_next",
+    "descripcion": "Busca la siguiente ocurrencia de texto desde la posicion del cursor.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "find": {
+          "type": "string"
+        },
+        "matchCase": {
+          "default": false,
+          "type": "boolean"
+        },
+        "forward": {
+          "default": true,
+          "type": "boolean"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "find"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "find_previous",
+    "descripcion": "Busca la ocurrencia anterior de texto desde la posicion del cursor.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "find": {
+          "type": "string"
+        },
+        "matchCase": {
+          "default": false,
+          "type": "boolean"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "find"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "font_list",
+    "descripcion": "Lista las fuentes instaladas (hasta 200).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "footnote_delete",
+    "descripcion": "Elimina la nota al pie indicada por su indice.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "index": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "index"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "footnote_insert",
+    "descripcion": "Inserta una nota al pie en la posicion del cursor.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "footnote_list",
+    "descripcion": "Lista todas las notas al pie del documento con su indice y texto.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "header_format",
+    "descripcion": "Configura la numeracion de pagina: numberStyle (arabic|upperRoman|lowerRoman|upperLetter|lowerLetter), restart, start, alignment, differentFirstPage, section.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "section": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "numberStyle": {
+          "type": "string",
+          "enum": [
+            "arabic",
+            "upperRoman",
+            "lowerRoman",
+            "upperLetter",
+            "lowerLetter"
+          ]
+        },
+        "restart": {
+          "type": "boolean"
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "alignment": {
+          "type": "string",
+          "enum": [
+            "left",
+            "center",
+            "right"
+          ]
+        },
+        "differentFirstPage": {
+          "type": "boolean"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "header_page_number",
+    "descripcion": "Limpia el encabezado primario de la sección 1, alinea a la derecha e inserta el campo de número de página (PAGE). Cumple APA 7 (número en la esquina superior derecha).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "hyperlink_add",
+    "descripcion": "Inserta un enlace en la posicion del cursor.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "url"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "hyperlink_list",
+    "descripcion": "Lista los hipervinculos del documento.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "hyperlink_remove",
+    "descripcion": "Elimina un hipervinculo por indice o por direccion (address).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "index": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "address": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "image_delete",
+    "descripcion": "Elimina una imagen por indice. floating=true para imagenes flotantes.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "index": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "floating": {
+          "type": "boolean"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "index"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "image_insert",
+    "descripcion": "Inserta una imagen en la posición del cursor. width y height opcionales en puntos.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "width": {
+          "type": "number",
+          "minimum": 1
+        },
+        "height": {
+          "type": "number",
+          "minimum": 1
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "image_list",
+    "descripcion": "Lista las imagenes del documento (en linea y flotantes) con tamaño y texto alternativo.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "image_move",
+    "descripcion": "Mueve o redimensiona una imagen por indice.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "index": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "left": {
+          "type": "number"
+        },
+        "top": {
+          "type": "number"
+        },
+        "width": {
+          "type": "number"
+        },
+        "height": {
+          "type": "number"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "insert_formatted_paragraph",
+    "descripcion": "Inserta un párrafo completo en un solo paso con estilo, bold/italic, alignment, firstLineIndent y leftIndent aplicados directamente. Mucho más rápido y fiable que combinar style_apply + text_insert + selection_font.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "style": {
+          "type": "string"
+        },
+        "bold": {
+          "type": "boolean"
+        },
+        "italic": {
+          "type": "boolean"
+        },
+        "alignment": {
+          "type": "string",
+          "enum": [
+            "left",
+            "center",
+            "right",
+            "justify"
+          ]
+        },
+        "firstLineIndent": {
+          "type": "number"
+        },
+        "leftIndent": {
+          "type": "number"
+        },
+        "newLine": {
+          "default": true,
+          "type": "boolean"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "insert_page_break",
+    "descripcion": "Inserta un salto de página en la posición del cursor.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "kill_word",
+    "descripcion": "Cierra todas las instancias de WINWORD.EXE (limpia procesos huerfanos).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "language_set",
+    "descripcion": "Fija el idioma de revision. language: es|es-BO|es-AR|es-MX|es-CL|es-CO|es-PE|en|en-GB|pt-BR|fr|de|it. scope: document (default) o selection.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "language": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "document",
+            "selection"
+          ]
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "language"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "line_numbers",
+    "descripcion": "Activa o desactiva los numeros de linea con countBy y start.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "active": {
+          "type": "boolean"
+        },
+        "countBy": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "start": {
+          "type": "integer",
+          "minimum": -9007199254740991,
+          "maximum": 9007199254740991
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "list_indent",
+    "descripcion": "Aumenta la sangría de la lista actual.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "list_insert",
+    "descripcion": "Inserta una lista: bullet (viñetas), number (numerada) o outline (esquema).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "default": "bullet",
+          "type": "string",
+          "enum": [
+            "bullet",
+            "number",
+            "outline"
+          ]
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "list_outdent",
+    "descripcion": "Reduce la sangría de la lista actual.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "macro_list",
+    "descripcion": "Lista las macros VBA disponibles.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "macro_run",
+    "descripcion": "Ejecuta una macro VBA por nombre.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "page_get_text",
+    "descripcion": "Extrae el texto de un rango de paginas (fromPage, toPage).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "fromPage": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "toPage": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "maxLength": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "fromPage"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "page_setup",
+    "descripcion": "Configura la pagina: orientation (portrait|landscape), marginTop/Bottom/Left/Right (en puntos).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "orientation": {
+          "type": "string",
+          "enum": [
+            "portrait",
+            "landscape"
+          ]
+        },
+        "marginTop": {
+          "type": "number"
+        },
+        "marginBottom": {
+          "type": "number"
+        },
+        "marginLeft": {
+          "type": "number"
+        },
+        "marginRight": {
+          "type": "number"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "paragraph_format_at_cursor",
+    "descripcion": "Aplica formato de párrafo (alignment, firstLineIndent, leftIndent) al párrafo donde está el cursor, sin mover la selección.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "alignment": {
+          "type": "string",
+          "enum": [
+            "left",
+            "center",
+            "right",
+            "justify"
+          ]
+        },
+        "firstLineIndent": {
+          "type": "number"
+        },
+        "leftIndent": {
+          "type": "number"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "paragraph_get",
+    "descripcion": "Lee las propiedades de parrafo actuales de la seleccion.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "paragraph_list",
+    "descripcion": "Audita los parrafos: estilo, nivel de esquema, alineacion, sangrias e interlineado. from/limit/ includeText opcionales.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "from": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2000
+        },
+        "includeText": {
+          "type": "boolean"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "password_protect",
+    "descripcion": "Protege el documento con contraseña.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "password": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "password"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "readability_stats",
+    "descripcion": "Estadisticas de legibilidad del documento (Flesch, Flesch-Kincaid, palabras, oraciones).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "redo",
+    "descripcion": "Rehace la ultima accion deshecha (o N acciones).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "count": {
+          "default": 1,
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "revision_accept_all",
+    "descripcion": "Acepta todas las revisiones pendientes.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "revision_list",
+    "descripcion": "Lista las revisiones pendientes (control de cambios) con autor, tipo y texto.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "revision_reject_all",
+    "descripcion": "Rechaza todas las revisiones pendientes.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "revision_track",
+    "descripcion": "Activa o desactiva el control de cambios. track: true/false.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "track": {
+          "type": "boolean"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "track"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "section_break",
+    "descripcion": "Inserta un salto de sección. type: \"new_page\" (nueva página) o \"continuous\" (continua).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "default": "new_page",
+          "type": "string",
+          "enum": [
+            "new_page",
+            "continuous"
+          ]
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "selection_copy",
+    "descripcion": "Copia la seleccion al portapapeles.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "selection_cut",
+    "descripcion": "Corta la seleccion al portapapeles.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "selection_delete",
+    "descripcion": "Borra la seleccion actual.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "selection_font",
+    "descripcion": "Aplica formato de fuente: name, size, bold, italic, underline, color, highlight, superscript, subscript, strikethrough, doubleStrikethrough, smallCaps, allCaps, hidden, spacing. reset=true limpia el formato previo.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "reset": {
+          "default": false,
+          "type": "boolean"
+        },
+        "name": {
+          "type": "string"
+        },
+        "size": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 400
+        },
+        "bold": {
+          "type": "boolean"
+        },
+        "italic": {
+          "type": "boolean"
+        },
+        "underline": {
+          "type": "string",
+          "enum": [
+            "none",
+            "single",
+            "double",
+            "words",
+            "wavy"
+          ]
+        },
+        "color": {
+          "type": "string",
+          "pattern": "^#?[0-9A-Fa-f]{6}$"
+        },
+        "highlight": {
+          "type": "string",
+          "enum": [
+            "none",
+            "black",
+            "blue",
+            "turquoise",
+            "brightGreen",
+            "pink",
+            "red",
+            "yellow",
+            "white",
+            "darkBlue",
+            "teal",
+            "green",
+            "violet",
+            "darkRed",
+            "darkYellow",
+            "gray50",
+            "gray25"
+          ]
+        },
+        "superscript": {
+          "type": "boolean"
+        },
+        "subscript": {
+          "type": "boolean"
+        },
+        "strikethrough": {
+          "type": "boolean"
+        },
+        "doubleStrikethrough": {
+          "type": "boolean"
+        },
+        "smallCaps": {
+          "type": "boolean"
+        },
+        "allCaps": {
+          "type": "boolean"
+        },
+        "hidden": {
+          "type": "boolean"
+        },
+        "spacing": {
+          "type": "number",
+          "minimum": -100,
+          "maximum": 500
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "selection_font_get",
+    "descripcion": "Lee las propiedades de fuente actuales de la seleccion.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "selection_get_info",
+    "descripcion": "Devuelve la posición del cursor: página, sección, rango de selección.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "selection_get_text",
+    "descripcion": "Devuelve el texto actualmente seleccionado.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "selection_go_to",
+    "descripcion": "Salta el cursor a una página o línea concreta, o a un marcador.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "what": {
+          "type": "string",
+          "enum": [
+            "page",
+            "line",
+            "bookmark"
+          ]
+        },
+        "which": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "count": {
+          "default": 1,
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "name": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "what"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "selection_move",
+    "descripcion": "Mueve el cursor. direction: up|down|left|right|forward|back|home|end. unit: character|word|line|paragraph|page|sentence|section|column|row|cell. extend=true amplía la selección.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "direction": {
+          "type": "string",
+          "enum": [
+            "up",
+            "down",
+            "left",
+            "right",
+            "forward",
+            "back",
+            "home",
+            "end"
+          ]
+        },
+        "unit": {
+          "default": "character",
+          "type": "string",
+          "enum": [
+            "character",
+            "word",
+            "sentence",
+            "paragraph",
+            "line",
+            "screen",
+            "page",
+            "section",
+            "column",
+            "row",
+            "cell"
+          ]
+        },
+        "count": {
+          "default": 1,
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "extend": {
+          "default": false,
+          "type": "boolean"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "direction"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "selection_paragraph",
+    "descripcion": "Formato de párrafo: alignment, lineSpacing, spaceBefore/After, indentLeft/Right, firstLineIndent y control tipográfico (keepNext, keepTogether, pageBreakBefore, widowControl).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "alignment": {
+          "type": "string",
+          "enum": [
+            "left",
+            "center",
+            "right",
+            "justify"
+          ]
+        },
+        "lineSpacing": {
+          "type": "string",
+          "enum": [
+            "single",
+            "1.5",
+            "double",
+            "atLeast",
+            "exactly",
+            "multiple"
+          ]
+        },
+        "lineSpacingValue": {
+          "type": "number",
+          "minimum": 0
+        },
+        "spaceBefore": {
+          "type": "number",
+          "minimum": 0
+        },
+        "spaceAfter": {
+          "type": "number",
+          "minimum": 0
+        },
+        "indentLeft": {
+          "type": "number"
+        },
+        "indentRight": {
+          "type": "number"
+        },
+        "firstLineIndent": {
+          "type": "number"
+        },
+        "keepNext": {
+          "type": "boolean"
+        },
+        "keepTogether": {
+          "type": "boolean"
+        },
+        "pageBreakBefore": {
+          "type": "boolean"
+        },
+        "widowControl": {
+          "type": "boolean"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "selection_paste",
+    "descripcion": "Pega el contenido del portapapeles en la posicion del cursor.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "selection_select_all",
+    "descripcion": "Selecciona todo el contenido del documento.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "shape_insert",
+    "descripcion": "Inserta una forma: rectangle, oval, line. Opcional: width, height, left, top, fillColor, text.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "shapeType": {
+          "default": "rectangle",
+          "type": "string",
+          "enum": [
+            "rectangle",
+            "oval",
+            "line"
+          ]
+        },
+        "width": {
+          "type": "number"
+        },
+        "height": {
+          "type": "number"
+        },
+        "left": {
+          "type": "number"
+        },
+        "top": {
+          "type": "number"
+        },
+        "fillColor": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "source_add",
+    "descripcion": "Registra una fuente en el gestor de citas de Word. xml: fuente en formato XML de Word (b:Source).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "tag": {
+          "type": "string"
+        },
+        "xml": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "tag",
+        "xml"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "source_list",
+    "descripcion": "Lista las fuentes registradas en el gestor de citas de Word.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "spell_check",
+    "descripcion": "Revisa la ortografia del documento y devuelve los errores encontrados (hasta 100).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "style_apply",
+    "descripcion": "Aplica un estilo de párrafo a la selección, p. ej. \"Heading 1\", \"Heading 2\", \"Title\", \"Normal\", \"Table Grid\".",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "style": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "style"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "style_create",
+    "descripcion": "Crea o sobrescribe un estilo de parrafo personalizado. baseOn: estilo base (default Normal).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "style": {
+          "type": "string"
+        },
+        "baseOn": {
+          "type": "string"
+        },
+        "font": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "size": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 400
+            },
+            "bold": {
+              "type": "boolean"
+            },
+            "italic": {
+              "type": "boolean"
+            }
+          }
+        },
+        "paragraph": {
+          "type": "object",
+          "properties": {
+            "alignment": {
+              "type": "string",
+              "enum": [
+                "left",
+                "center",
+                "right",
+                "justify"
+              ]
+            },
+            "lineSpacing": {
+              "type": "string",
+              "enum": [
+                "single",
+                "1.5",
+                "double",
+                "atLeast",
+                "exactly",
+                "multiple"
+              ]
+            },
+            "spaceBefore": {
+              "type": "number",
+              "minimum": 0
+            },
+            "spaceAfter": {
+              "type": "number",
+              "minimum": 0
+            },
+            "indentLeft": {
+              "type": "number"
+            },
+            "firstLineIndent": {
+              "type": "number"
+            }
+          }
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "style"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "style_get",
+    "descripcion": "Devuelve la definicion de un estilo (fuente, tamano, negrita, alineacion, interlineado, sangrias).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "style": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "style"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "style_list",
+    "descripcion": "Lista todos los estilos disponibles en el documento.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "style_modify",
+    "descripcion": "Modifica la definición de un estilo: font (name, size, bold, italic, color, underline) y paragraph (alignment, lineSpacing, spaceBefore, spaceAfter, indentLeft, indentRight, firstLineIndent).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "style": {
+          "type": "string"
+        },
+        "font": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "size": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 400
+            },
+            "bold": {
+              "type": "boolean"
+            },
+            "italic": {
+              "type": "boolean"
+            },
+            "color": {
+              "type": "string",
+              "pattern": "^#?[0-9A-Fa-f]{6}$"
+            },
+            "underline": {
+              "type": "string",
+              "enum": [
+                "none",
+                "single",
+                "double"
+              ]
+            }
+          }
+        },
+        "paragraph": {
+          "type": "object",
+          "properties": {
+            "alignment": {
+              "type": "string",
+              "enum": [
+                "left",
+                "center",
+                "right",
+                "justify"
+              ]
+            },
+            "lineSpacing": {
+              "type": "string",
+              "enum": [
+                "single",
+                "1.5",
+                "double",
+                "atLeast",
+                "exactly",
+                "multiple"
+              ]
+            },
+            "lineSpacingValue": {
+              "type": "number",
+              "minimum": 0
+            },
+            "spaceBefore": {
+              "type": "number",
+              "minimum": 0
+            },
+            "spaceAfter": {
+              "type": "number",
+              "minimum": 0
+            },
+            "indentLeft": {
+              "type": "number"
+            },
+            "indentRight": {
+              "type": "number"
+            },
+            "firstLineIndent": {
+              "type": "number"
+            }
+          }
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "style"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "table_add_column",
+    "descripcion": "Anade una columna a la tabla. beforeCol: posicion donde insertar (opcional, al final por defecto).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "table": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "beforeCol": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "table_add_row",
+    "descripcion": "Anade una fila a la tabla. beforeRow: posicion donde insertar (opcional, al final por defecto).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "table": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "beforeRow": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "table_apa_format",
+    "descripcion": "Aplica formato de tabla APA 7: elimina todos los bordes y traza solo las líneas horizontales estándar (superior, bajo el encabezado e inferior).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "table": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "table_autofit",
+    "descripcion": "Ajusta el ancho de las columnas de una tabla. mode: content (segun contenido), window (segun ventana), fixed (fijo).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "content",
+            "window",
+            "fixed"
+          ]
+        },
+        "table": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "table_delete",
+    "descripcion": "Elimina una tabla del documento (por defecto la ultima).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "table": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "table_delete_column",
+    "descripcion": "Elimina una columna de la tabla.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "table": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "col": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "col"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "table_delete_row",
+    "descripcion": "Elimina una fila de la tabla.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "table": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "row": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "row"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "table_format",
+    "descripcion": "Aplica formato a toda la tabla: borderStyle (none|single|double|dashed|dotted|thick), backgroundColor (#RRGGBB).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "table": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "borderStyle": {
+          "type": "string",
+          "enum": [
+            "none",
+            "single",
+            "double",
+            "dashed",
+            "dotted",
+            "thick"
+          ]
+        },
+        "backgroundColor": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "table_get",
+    "descripcion": "Lee el contenido de una tabla del documento activo (por defecto la última).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "table": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "table_insert",
+    "descripcion": "Crea una tabla en la posición del cursor. style opcional (p. ej. \"Table Grid\").",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "rows": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 200
+        },
+        "cols": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 60
+        },
+        "style": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "rows",
+        "cols"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "table_of_figures",
+    "descripcion": "Inserta un indice de tablas o figuras a partir de los epigrafes. label: Tabla o Figura. title opcional.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "label": {
+          "default": "Tabla",
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "table_set_cell",
+    "descripcion": "Escribe texto en una celda de la última tabla creada (o la indicada en table).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "table": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "row": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "col": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "text": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "row",
+        "col",
+        "text"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "table_sort",
+    "descripcion": "Ordena las filas de una tabla por una columna. descending=true para orden descendente.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "column": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "descending": {
+          "type": "boolean"
+        },
+        "excludeHeader": {
+          "type": "boolean"
+        },
+        "table": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "text_find_replace",
+    "descripcion": "Busca y reemplaza texto en todo el documento. matchCase, wholeWord y wildcards opcionales (wildcards usa sintaxis de Word, p. ej. \"<[a-z]{4}>\").",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "find": {
+          "type": "string"
+        },
+        "replace": {
+          "type": "string"
+        },
+        "matchCase": {
+          "default": false,
+          "type": "boolean"
+        },
+        "wholeWord": {
+          "default": false,
+          "type": "boolean"
+        },
+        "wildcards": {
+          "default": false,
+          "type": "boolean"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "find",
+        "replace"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "text_insert",
+    "descripcion": "Escribe texto en la posición del cursor. newLine=true añade un salto de párrafo al final.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "newLine": {
+          "default": false,
+          "type": "boolean"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "text_insert_paragraph",
+    "descripcion": "Escribe un párrafo completo (texto + salto de línea) en la posición del cursor.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "text_to_table",
+    "descripcion": "Convierte el texto seleccionado en una tabla usando un separador (por defecto tabulador).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "rows": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "cols": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "separator": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "required": [
+        "rows",
+        "cols"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "toc_insert",
+    "descripcion": "Inserta un índice de contenidos (Table of Contents). title: título del índice, position: \"start\" para insertar al inicio, upperLevel/lowerLevel: niveles (1-9).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "position": {
+          "default": "cursor",
+          "type": "string",
+          "enum": [
+            "start",
+            "cursor"
+          ]
+        },
+        "upperLevel": {
+          "default": 3,
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9
+        },
+        "lowerLevel": {
+          "default": 1,
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "toc_update",
+    "descripcion": "Actualiza todos los índices de contenidos y listas de figuras del documento.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "undo",
+    "descripcion": "Deshace la ultima accion (o N acciones).",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "count": {
+          "default": 1,
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "undo_available",
+    "descripcion": "Consulta cuantos pasos hay en el historial de deshacer del documento.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "undo_record_end",
+    "descripcion": "Cierra el registro de deshacer personalizado abierto con undo_record_start.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "undo_record_start",
+    "descripcion": "Inicia un registro de deshacer personalizado. Todo lo que se ejecute hasta undo_record_end se revierte con un solo undo.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "view_mode",
+    "descripcion": "Controla la vista de Word: mode (print|normal|outline|web|reading|preview|master), zoom (10-500), rulers, formattingMarks.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "print",
+            "normal",
+            "outline",
+            "web",
+            "reading",
+            "preview",
+            "master"
+          ]
+        },
+        "zoom": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 500
+        },
+        "rulers": {
+          "type": "boolean"
+        },
+        "formattingMarks": {
+          "type": "boolean"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "watermark_add",
+    "descripcion": "Anade una marca de agua de texto al documento. fontSize y color opcionales.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "fontSize": {
+          "type": "number"
+        },
+        "color": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "window_state",
+    "descripcion": "Consulta o controla el estado de la ventana de Word: normal | minimized | maximized y su visibilidad.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "state": {
+          "type": "string",
+          "enum": [
+            "normal",
+            "minimized",
+            "maximized"
+          ]
+        },
+        "visible": {
+          "type": "boolean"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "word_health",
+    "descripcion": "Devuelve el estado actual del servidor: Word abierto, pid del proceso de PowerShell, arquitectura detectada, estado del puente y el directorio donde se crean los archivos con rutas relativas.",
+    "esquema": {
+      "type": "object",
+      "properties": {},
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "word_launch",
+    "descripcion": "Abre Microsoft Word en pantalla y devuelve información de la aplicación y del documento actual. Por defecto visible=true para que puedas verlo. Si Word ya está abierto, lo usa y no lo abre de nuevo.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "visible": {
+          "type": "boolean"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "nombre": "word_quit",
+    "descripcion": "Cierra Microsoft Word. save=true guarda antes todos los documentos abiertos.",
+    "esquema": {
+      "type": "object",
+      "properties": {
+        "save": {
+          "type": "boolean"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 900000
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  }
+]

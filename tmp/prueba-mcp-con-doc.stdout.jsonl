@@ -1,0 +1,13 @@
+RESULTADO OK — ver tmp/prueba-mcp-con-doc.resultado.json
+{
+  "pasosEjecutados": 8,
+  "totalSinContarLanzamientosDeComando": 0,
+  "herramientasInvocadas": [
+    "word_launch",
+    "document_create",
+    "text_insert_paragraph",
+    "style_list",
+    "document_get_text",
+    "document_close"
+  ]
+}

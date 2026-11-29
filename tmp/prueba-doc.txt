@@ -1,0 +1,5 @@
+Word MCP - Documento de prueba
+
+Parrafo 1: Este es un documento de prueba creado por el servidor MCP para verificar que la integracion funciona.
+
+Parrafo 2: Segunda linea de prueba con mas texto.

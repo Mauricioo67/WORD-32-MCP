@@ -1,0 +1,14 @@
+﻿import { PuentePowershell } from '../src/infraestructura/puente-powershell.js';
+const DOC='C:\\Users\\HP\\Downloads\\desarrollo2\\Modelado_UML_y_Diseño_SanMagno.docx';
+const p=new PuentePowershell({tiempoMaximo:180000,registro:m=>console.log('[ps]',m)});
+const cmd=(c,a={},o={})=>p.ejecutar(c,a,o);
+await cmd('document_open',{path:DOC},{tiempoMaximo:240000});
+const t=await cmd('document_get_text',{maxLength:60000});
+const txt=t.text||t.content||JSON.stringify(t);
+const i=txt.lastIndexOf('Anexo A');
+console.log('LARGO TEXTO',txt.length);
+console.log('---TAIL---');
+console.log(txt.slice(i-200).replace(/\r/g,'\n'));
+await cmd('find_next',{find:'Anexo A'});
+console.log('PAGINA ANEXO',JSON.stringify(await cmd('selection_get_info')));
+await p.cerrar();

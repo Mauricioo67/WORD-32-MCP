@@ -1,0 +1,373 @@
+﻿4|1 / 1.1 / 1.1.1
+4|1 / a / i
+2|Acrónimo HTML
+4|Artículo / Sección
+1|Asunto del comentario
+1|Bibliografía
+1|Cierre
+1|Cita
+1|Cita destacada
+2|Cita HTML
+2|Código HTML
+1|Continuar lista
+1|Continuar lista 2
+1|Continuar lista 3
+1|Continuar lista 4
+1|Continuar lista 5
+3|Cuadrícula clara
+3|Cuadrícula clara - Énfasis 1
+3|Cuadrícula clara - Énfasis 2
+3|Cuadrícula clara - Énfasis 3
+3|Cuadrícula clara - Énfasis 4
+3|Cuadrícula clara - Énfasis 5
+3|Cuadrícula clara - Énfasis 6
+3|Cuadrícula de tabla 2
+3|Cuadrícula de tabla 3
+3|Cuadrícula de tabla 4
+3|Cuadrícula media 1
+3|Cuadrícula media 1 - Énfasis 1
+3|Cuadrícula media 1 - Énfasis 2
+3|Cuadrícula media 1 - Énfasis 3
+3|Cuadrícula media 1 - Énfasis 4
+3|Cuadrícula media 1 - Énfasis 5
+3|Cuadrícula media 1 - Énfasis 6
+3|Cuadrícula media 2
+3|Cuadrícula media 2 - Énfasis 1
+3|Cuadrícula media 2 - Énfasis 2
+3|Cuadrícula media 2 - Énfasis 3
+3|Cuadrícula media 2 - Énfasis 4
+3|Cuadrícula media 2 - Énfasis 5
+3|Cuadrícula media 2 - Énfasis 6
+3|Cuadrícula media 3
+3|Cuadrícula media 3 - Énfasis 1
+3|Cuadrícula media 3 - Énfasis 2
+3|Cuadrícula media 3 - Énfasis 3
+3|Cuadrícula media 3 - Énfasis 4
+3|Cuadrícula media 3 - Énfasis 5
+3|Cuadrícula media 3 - Énfasis 6
+3|Cuadrícula vistosa
+3|Cuadrícula vistosa - Énfasis 1
+3|Cuadrícula vistosa - Énfasis 2
+3|Cuadrícula vistosa - Énfasis 3
+3|Cuadrícula vistosa - Énfasis 4
+3|Cuadrícula vistosa - Énfasis 5
+3|Cuadrícula vistosa - Énfasis 6
+2|Definición HTML
+1|Descripción
+1|Dirección HTML
+1|Dirección sobre
+2|Ejemplo de HTML
+1|Encabezado
+1|Encabezado de lista
+1|Encabezado de mensaje
+1|Encabezado de nota
+2|Énfasis
+2|Énfasis intenso
+2|Énfasis sutil
+1|Fecha
+1|Firma
+1|Firma de correo electrónico
+2|Fuente de párrafo predeter.
+2|Hashtag
+2|Hipervínculo
+2|Hipervínculo inteligente
+2|Hipervínculo visitado
+1|HTML con formato previo
+1|Índice 1
+1|Índice 2
+1|Índice 3
+1|Índice 4
+1|Índice 5
+1|Índice 6
+1|Índice 7
+1|Índice 8
+1|Índice 9
+1|Lista
+1|Lista 2
+1|Lista 3
+1|Lista 4
+1|Lista 5
+3|Lista clara
+3|Lista clara - Énfasis 1
+3|Lista clara - Énfasis 2
+3|Lista clara - Énfasis 3
+3|Lista clara - Énfasis 4
+3|Lista clara - Énfasis 5
+3|Lista clara - Énfasis 6
+1|Lista con números
+1|Lista con números 2
+1|Lista con números 3
+1|Lista con números 4
+1|Lista con números 5
+1|Lista con viñetas
+1|Lista con viñetas 2
+1|Lista con viñetas 3
+1|Lista con viñetas 4
+1|Lista con viñetas 5
+3|Lista media 1
+3|Lista media 1 - Énfasis 1
+3|Lista media 1 - Énfasis 2
+3|Lista media 1 - Énfasis 3
+3|Lista media 1 - Énfasis 4
+3|Lista media 1 - Énfasis 5
+3|Lista media 1 - Énfasis 6
+3|Lista media 2
+3|Lista media 2 - Énfasis 1
+3|Lista media 2 - Énfasis 2
+3|Lista media 2 - Énfasis 3
+3|Lista media 2 - Énfasis 4
+3|Lista media 2 - Énfasis 5
+3|Lista media 2 - Énfasis 6
+3|Lista oscura
+3|Lista oscura - Énfasis 1
+3|Lista oscura - Énfasis 2
+3|Lista oscura - Énfasis 3
+3|Lista oscura - Énfasis 4
+3|Lista oscura - Énfasis 5
+3|Lista oscura - Énfasis 6
+3|Lista vistosa
+3|Lista vistosa - Énfasis 1
+3|Lista vistosa - Énfasis 2
+3|Lista vistosa - Énfasis 3
+3|Lista vistosa - Énfasis 4
+3|Lista vistosa - Énfasis 5
+3|Lista vistosa - Énfasis 6
+1|Mapa del documento
+2|Máquina de escribir HTML
+2|Mención sin resolver
+2|Mencionar
+1|Normal
+1|Normal (Web)
+2|Número de línea
+2|Número de página
+1|Párrafo de lista
+1|Pie de página
+2|Ref. de comentario
+2|Ref. de nota al final
+2|Ref. de nota al pie
+2|Referencia intensa
+2|Referencia sutil
+1|Remite de sobre
+1|Saludo
+1|Sangría 2 de t. independiente
+1|Sangría 3 de t. independiente
+1|Sangría de texto normal
+1|Sangría normal
+1|Sin espaciado
+4|Sin lista
+2|SmartLink
+3|Sombreado claro
+3|Sombreado claro - Énfasis 1
+3|Sombreado claro - Énfasis 2
+3|Sombreado claro - Énfasis 3
+3|Sombreado claro - Énfasis 4
+3|Sombreado claro - Énfasis 5
+3|Sombreado claro - Énfasis 6
+3|Sombreado medio 1
+3|Sombreado medio 1 - Énfasis 1
+3|Sombreado medio 1 - Énfasis 2
+3|Sombreado medio 1 - Énfasis 3
+3|Sombreado medio 1 - Énfasis 4
+3|Sombreado medio 1 - Énfasis 5
+3|Sombreado medio 1 - Énfasis 6
+3|Sombreado medio 2
+3|Sombreado medio 2 - Énfasis 1
+3|Sombreado medio 2 - Énfasis 2
+3|Sombreado medio 2 - Énfasis 3
+3|Sombreado medio 2 - Énfasis 4
+3|Sombreado medio 2 - Énfasis 5
+3|Sombreado medio 2 - Énfasis 6
+3|Sombreado vistoso
+3|Sombreado vistoso - Énfasis 1
+3|Sombreado vistoso - Énfasis 2
+3|Sombreado vistoso - Énfasis 3
+3|Sombreado vistoso - Énfasis 4
+3|Sombreado vistoso - Énfasis 5
+3|Sombreado vistoso - Énfasis 6
+1|Subtítulo
+3|Tabla básica 1
+3|Tabla básica 2
+3|Tabla básica 3
+3|Tabla clásica 1
+3|Tabla clásica 2
+3|Tabla clásica 3
+3|Tabla clásica 4
+3|Tabla con columnas 1
+3|Tabla con columnas 2
+3|Tabla con columnas 3
+3|Tabla con columnas 4
+3|Tabla con columnas 5
+3|Tabla con cuadrícula
+3|Tabla con cuadrícula 1
+3|Tabla con cuadrícula 1 clara
+3|Tabla con cuadrícula 1 clara - Énfasis 1
+3|Tabla con cuadrícula 1 clara - Énfasis 3
+3|Tabla con cuadrícula 1 clara - Énfasis 4
+3|Tabla con cuadrícula 1 clara - Énfasis 5
+3|Tabla con cuadrícula 1 clara - Énfasis 6
+3|Tabla con cuadrícula 1 Claro - Énfasis 2
+3|Tabla con cuadrícula 2 - Énfasis 1
+3|Tabla con cuadrícula 2 - Énfasis 2
+3|Tabla con cuadrícula 2 - Énfasis 3
+3|Tabla con cuadrícula 2 - Énfasis 4
+3|Tabla con cuadrícula 2 - Énfasis 5
+3|Tabla con cuadrícula 2 - Énfasis 6
+3|Tabla con cuadrícula 3 - Énfasis 1
+3|Tabla con cuadrícula 3 - Énfasis 2
+3|Tabla con cuadrícula 3 - Énfasis 3
+3|Tabla con cuadrícula 3 - Énfasis 4
+3|Tabla con cuadrícula 3 - Énfasis 5
+3|Tabla con cuadrícula 3 - Énfasis 6
+3|Tabla con cuadrícula 4 - Énfasis 1
+3|Tabla con cuadrícula 4 - Énfasis 2
+3|Tabla con cuadrícula 4 - Énfasis 3
+3|Tabla con cuadrícula 4 - Énfasis 4
+3|Tabla con cuadrícula 4 - Énfasis 5
+3|Tabla con cuadrícula 4 - Énfasis 6
+3|Tabla con cuadrícula 5
+3|Tabla con cuadrícula 5 oscura
+3|Tabla con cuadrícula 5 oscura - Énfasis 1
+3|Tabla con cuadrícula 5 oscura - Énfasis 2
+3|Tabla con cuadrícula 5 oscura - Énfasis 3
+3|Tabla con cuadrícula 5 oscura - Énfasis 4
+3|Tabla con cuadrícula 5 oscura - Énfasis 5
+3|Tabla con cuadrícula 5 oscura - Énfasis 6
+3|Tabla con cuadrícula 6
+3|Tabla con cuadrícula 6 con colores
+3|Tabla con cuadrícula 6 con colores - Énfasis 1
+3|Tabla con cuadrícula 6 con colores - Énfasis 2
+3|Tabla con cuadrícula 6 con colores - Énfasis 3
+3|Tabla con cuadrícula 6 con colores - Énfasis 4
+3|Tabla con cuadrícula 6 con colores - Énfasis 5
+3|Tabla con cuadrícula 6 con colores - Énfasis 6
+3|Tabla con cuadrícula 7
+3|Tabla con cuadrícula 7 con colores
+3|Tabla con cuadrícula 7 con colores - Énfasis 1
+3|Tabla con cuadrícula 7 con colores - Énfasis 2
+3|Tabla con cuadrícula 7 con colores - Énfasis 3
+3|Tabla con cuadrícula 7 con colores - Énfasis 4
+3|Tabla con cuadrícula 7 con colores - Énfasis 5
+3|Tabla con cuadrícula 7 con colores - Énfasis 6
+3|Tabla con cuadrícula 8
+3|Tabla con cuadrícula clara
+3|Tabla con efectos 3D 1
+3|Tabla con efectos 3D 2
+3|Tabla con efectos 3D 3
+3|Tabla con lista 1
+3|Tabla con lista 2
+3|Tabla con lista 3
+3|Tabla con lista 4
+3|Tabla con lista 5
+3|Tabla con lista 6
+3|Tabla con lista 7
+3|Tabla con lista 8
+3|Tabla con tema
+3|Tabla de cuadrícula 2
+3|Tabla de cuadrícula 3
+3|Tabla de cuadrícula 4
+1|Tabla de ilustraciones
+3|Tabla de lista 1 clara
+3|Tabla de lista 1 clara - Énfasis 1
+3|Tabla de lista 1 clara - Énfasis 2
+3|Tabla de lista 1 clara - Énfasis 3
+3|Tabla de lista 1 clara - Énfasis 4
+3|Tabla de lista 1 clara - Énfasis 5
+3|Tabla de lista 1 clara - Énfasis 6
+3|Tabla de lista 2
+3|Tabla de lista 2 - Énfasis 1
+3|Tabla de lista 2 - Énfasis 2
+3|Tabla de lista 2 - Énfasis 3
+3|Tabla de lista 2 - Énfasis 4
+3|Tabla de lista 2 - Énfasis 5
+3|Tabla de lista 2 - Énfasis 6
+3|Tabla de lista 3
+3|Tabla de lista 3 - Énfasis 1
+3|Tabla de lista 3 - Énfasis 2
+3|Tabla de lista 3 - Énfasis 3
+3|Tabla de lista 3 - Énfasis 4
+3|Tabla de lista 3 - Énfasis 5
+3|Tabla de lista 3 - Énfasis 6
+3|Tabla de lista 4
+3|Tabla de lista 4 - Énfasis 1
+3|Tabla de lista 4 - Énfasis 2
+3|Tabla de lista 4 - Énfasis 3
+3|Tabla de lista 4 - Énfasis 4
+3|Tabla de lista 4 - Énfasis 5
+3|Tabla de lista 4 - Énfasis 6
+3|Tabla de lista 5 oscura
+3|Tabla de lista 5 oscura - Énfasis 1
+3|Tabla de lista 5 oscura - Énfasis 2
+3|Tabla de lista 5 oscura - Énfasis 3
+3|Tabla de lista 5 oscura - Énfasis 4
+3|Tabla de lista 5 oscura - Énfasis 5
+3|Tabla de lista 5 oscura - Énfasis 6
+3|Tabla de lista 6 con colores
+3|Tabla de lista 6 con colores - Énfasis 1
+3|Tabla de lista 6 con colores - Énfasis 2
+3|Tabla de lista 6 con colores - Énfasis 3
+3|Tabla de lista 6 con colores - Énfasis 4
+3|Tabla de lista 6 con colores - Énfasis 5
+3|Tabla de lista 6 con colores - Énfasis 6
+3|Tabla de lista 7 con colores
+3|Tabla de lista 7 con colores - Énfasis 1
+3|Tabla de lista 7 con colores - Énfasis 2
+3|Tabla de lista 7 con colores - Énfasis 3
+3|Tabla de lista 7 con colores - Énfasis 4
+3|Tabla de lista 7 con colores - Énfasis 5
+3|Tabla de lista 7 con colores - Énfasis 6
+3|Tabla elegante
+3|Tabla moderna
+3|Tabla normal
+3|Tabla normal 1
+3|Tabla normal 2
+3|Tabla normal 3
+3|Tabla normal 4
+3|Tabla normal 5
+3|Tabla profesional
+3|Tabla sutil 1
+3|Tabla sutil 2
+3|Tabla vistosa 1
+3|Tabla vistosa 2
+3|Tabla vistosa 3
+3|Tabla web 1
+3|Tabla web 2
+3|Tabla web 3
+1|TDC 1
+1|TDC 2
+1|TDC 3
+1|TDC 4
+1|TDC 5
+1|TDC 6
+1|TDC 7
+1|TDC 8
+1|TDC 9
+2|Teclado HTML
+1|Texto comentario
+1|Texto con sangría
+1|Texto de bloque
+1|Texto de globo
+2|Texto del marcador de posición
+2|Texto en negrita
+1|Texto independiente
+1|Texto independiente 2
+1|Texto independiente 3
+1|Texto independiente primera sangría
+1|Texto independiente primera sangría 2
+1|Texto macro
+1|Texto nota al final
+1|Texto nota pie
+1|Texto sin formato
+1|Título
+1|Título 1
+1|Título 2
+1|Título 3
+1|Título 4
+1|Título 5
+1|Título 6
+1|Título 7
+1|Título 8
+1|Título 9
+1|Título de índice
+2|Título del libro
+1|Título TDC
+2|Variable HTML

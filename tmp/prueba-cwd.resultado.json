@@ -1,0 +1,130 @@
+{
+  "carpetaAgente": "C:\\Users\\HP\\Downloads\\mcp\\word-mcp\\tmp\\carpeta-agente",
+  "cwdDelProceso": "C:\\Users\\HP\\Downloads\\mcp\\word-mcp\\tmp\\carpeta-agente",
+  "pasos": [
+    {
+      "nombre": "word_health",
+      "args": {},
+      "ok": true,
+      "ms": 0
+    },
+    {
+      "nombre": "word_launch",
+      "args": {},
+      "ok": true,
+      "ms": 1008
+    },
+    {
+      "nombre": "window_state",
+      "args": {},
+      "ok": true,
+      "ms": 15
+    },
+    {
+      "nombre": "document_create",
+      "args": {},
+      "ok": true,
+      "ms": 163
+    },
+    {
+      "nombre": "document_create",
+      "args": {
+        "path": "salidas/informe"
+      },
+      "ok": true,
+      "ms": 211
+    },
+    {
+      "nombre": "document_set_text",
+      "args": {
+        "text": "Prueba de directorio de invocacion."
+      },
+      "ok": true,
+      "ms": 151
+    },
+    {
+      "nombre": "document_save",
+      "args": {
+        "path": "copia.docx"
+      },
+      "ok": true,
+      "ms": 68
+    },
+    {
+      "nombre": "document_open",
+      "args": {
+        "path": "copia.docx"
+      },
+      "ok": true,
+      "ms": 37
+    },
+    {
+      "nombre": "document_list",
+      "args": {},
+      "ok": true,
+      "ms": 29
+    },
+    {
+      "nombre": "document_activate",
+      "args": {
+        "name": "copia.docx"
+      },
+      "ok": true,
+      "ms": 19
+    },
+    {
+      "nombre": "document_close",
+      "args": {
+        "save": false
+      },
+      "ok": true,
+      "ms": 59
+    },
+    {
+      "nombre": "document_list",
+      "args": {},
+      "ok": true,
+      "ms": 13
+    },
+    {
+      "nombre": "document_activate",
+      "args": {
+        "name": "Documento1.docx"
+      },
+      "ok": true,
+      "ms": 10
+    },
+    {
+      "nombre": "document_close",
+      "args": {
+        "save": false
+      },
+      "ok": true,
+      "ms": 57
+    },
+    {
+      "nombre": "document_list",
+      "args": {},
+      "ok": true,
+      "ms": 18
+    }
+  ],
+  "comprobaciones": [
+    {
+      "relativo": "Documento1.docx",
+      "existe": true,
+      "absoluto": "C:\\Users\\HP\\Downloads\\mcp\\word-mcp\\tmp\\carpeta-agente\\Documento1.docx"
+    },
+    {
+      "relativo": "salidas\\informe.docx",
+      "existe": true,
+      "absoluto": "C:\\Users\\HP\\Downloads\\mcp\\word-mcp\\tmp\\carpeta-agente\\salidas\\informe.docx"
+    },
+    {
+      "relativo": "copia.docx",
+      "existe": true,
+      "absoluto": "C:\\Users\\HP\\Downloads\\mcp\\word-mcp\\tmp\\carpeta-agente\\copia.docx"
+    }
+  ],
+  "todoCorrecto": true
+}

@@ -1,0 +1,215 @@
+{
+  "resumen": {
+    "pasosEjecutados": 7,
+    "totalSinContarLanzamientosDeComando": 0,
+    "herramientasInvocadas": [
+      "word_launch",
+      "document_create",
+      "text_insert_paragraph",
+      "style_list",
+      "document_get_text",
+      "document_close"
+    ]
+  },
+  "invocacionesAlPuerto": [
+    {
+      "comando": "word_launch",
+      "argumentos": {
+        "visible": true
+      },
+      "opciones": {}
+    },
+    {
+      "comando": "document_create",
+      "argumentos": {},
+      "opciones": {}
+    },
+    {
+      "comando": "text_insert_paragraph",
+      "argumentos": {
+        "texto": "Este es el primer parrafo insertado por el MCP.",
+        "paragraph": 0
+      },
+      "opciones": {}
+    },
+    {
+      "comando": "text_insert_paragraph",
+      "argumentos": {
+        "texto": "Segundo parrafo de prueba para validar insercion multiple.",
+        "paragraph": 1
+      },
+      "opciones": {}
+    },
+    {
+      "comando": "style_list",
+      "argumentos": {},
+      "opciones": {}
+    },
+    {
+      "comando": "document_get_text",
+      "argumentos": {},
+      "opciones": {}
+    },
+    {
+      "comando": "document_close",
+      "argumentos": {},
+      "opciones": {}
+    }
+  ],
+  "resultadosPorPaso": [
+    {
+      "paso": "word_launch",
+      "argumentos": {
+        "visible": true
+      },
+      "tiempoMs": 0,
+      "resultado": {
+        "abierto": true,
+        "nombre": "Microsoft Word",
+        "version": "16.0",
+        "documentoActual": null,
+        "documentosAbiertos": 0
+      }
+    },
+    {
+      "paso": "document_create",
+      "argumentos": {},
+      "tiempoMs": 1,
+      "resultado": {
+        "ok": true,
+        "documento": {
+          "nombre": "Documento1",
+          "ruta": null,
+          "guid": "{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}",
+          "modificado": false
+        }
+      }
+    },
+    {
+      "paso": "text_insert_paragraph",
+      "argumentos": {
+        "texto": "Este es el primer parrafo insertado por el MCP.",
+        "paragraph": 0
+      },
+      "tiempoMs": 3,
+      "resultado": {
+        "ok": true,
+        "textoInsertado": "Este es el primer parrafo insertado por el MCP.",
+        "parrafo": 0
+      }
+    },
+    {
+      "paso": "text_insert_paragraph",
+      "argumentos": {
+        "texto": "Segundo parrafo de prueba para validar insercion multiple.",
+        "paragraph": 1
+      },
+      "tiempoMs": 9,
+      "resultado": {
+        "ok": true,
+        "textoInsertado": "Segundo parrafo de prueba para validar insercion multiple.",
+        "parrafo": 1
+      }
+    },
+    {
+      "paso": "style_list",
+      "argumentos": {},
+      "tiempoMs": 15,
+      "resultado": {
+        "ok": true,
+        "estilos": [
+          {
+            "nombre": "Normal",
+            "tipo": "Paragraph"
+          },
+          {
+            "nombre": "Heading 1",
+            "tipo": "Paragraph"
+          },
+          {
+            "nombre": "Heading 2",
+            "tipo": "Paragraph"
+          },
+          {
+            "nombre": "Title",
+            "tipo": "Paragraph"
+          }
+        ]
+      }
+    },
+    {
+      "paso": "document_get_text",
+      "argumentos": {},
+      "tiempoMs": 16,
+      "resultado": {
+        "ok": true,
+        "texto": "[object Object]\n[object Object]"
+      }
+    },
+    {
+      "paso": "document_close",
+      "argumentos": {},
+      "tiempoMs": 15,
+      "resultado": {
+        "ok": true,
+        "cerrado": true
+      }
+    }
+  ],
+  "salidaRegistro": [
+    {
+      "comando": "word_launch",
+      "argumentos": {
+        "visible": true
+      },
+      "duracionMs": 0,
+      "exito": true
+    },
+    {
+      "comando": "document_create",
+      "argumentos": {},
+      "duracionMs": 1,
+      "exito": true
+    },
+    {
+      "comando": "text_insert_paragraph",
+      "argumentos": {
+        "texto": "Este es el primer parrafo insertado por el MCP.",
+        "paragraph": 0
+      },
+      "duracionMs": 3,
+      "exito": true
+    },
+    {
+      "comando": "text_insert_paragraph",
+      "argumentos": {
+        "texto": "Segundo parrafo de prueba para validar insercion multiple.",
+        "paragraph": 1
+      },
+      "duracionMs": 9,
+      "exito": true
+    },
+    {
+      "comando": "style_list",
+      "argumentos": {},
+      "duracionMs": 15,
+      "exito": true
+    },
+    {
+      "comando": "document_get_text",
+      "argumentos": {},
+      "duracionMs": 15,
+      "exito": true
+    },
+    {
+      "comando": "document_close",
+      "argumentos": {},
+      "duracionMs": 15,
+      "exito": true
+    }
+  ],
+  "documentGetText": {
+    "ok": true,
+    "texto": "[object Object]\n[object Object]"
+  }
+}

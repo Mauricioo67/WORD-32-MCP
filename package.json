@@ -1,0 +1,32 @@
+{
+  "name": "word-mcp",
+  "version": "2.0.0",
+  "description": "Servidor MCP para controlar Microsoft Word en Windows via COM (PowerShell). Arquitectura por capas y deteccion automatica de la arquitectura de Word (32/64 bits).",
+  "type": "module",
+  "main": "src/servidor.js",
+  "scripts": {
+    "start": "node src/servidor.js",
+    "test": "node test/smoke.js",
+    "test:unitarios": "node --test \"test/unitarios/**/*.test.js\"",
+    "test:cobertura": "node --test --experimental-test-coverage --test-coverage-branches=90 \"test/unitarios/**/*.test.js\"",
+    "test:bridge": "node test/bridge-direct.mjs",
+    "test:resilience": "node test/resilience.mjs",
+    "test:e2e": "node test/mcp-e2e.mjs",
+    "test:entornos": "node test/entornos.mjs",
+    "test:academic": "node test/advanced-test.js && node test/apa-imryd-test.js && node test/insights-test.js && node test/typography-test.js",
+    "lint": "eslint src test scripts",
+    "diagnose": "node scripts/diagnose.mjs",
+    "check:ascii": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/diagnose-ascii.ps1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.13.0"
+  }
+}

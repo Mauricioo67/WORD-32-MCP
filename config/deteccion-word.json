@@ -1,0 +1,14 @@
+{
+  "comentario": "Unica fuente de verdad para detectar Word. La lee el resolvedor de Node (src/infraestructura/resolvedor-powershell.js) y el servidor de PowerShell (powershell/modulos/comun.ps1). Si hay que anadir una ruta de instalacion, se anade aqui y la usan los dos lenguajes. Debe ser ASCII.",
+  "clsid": "{000209FF-0000-0000-C000-000000000046}",
+  "rutasWord": [
+    "C:\\Program Files (x86)\\Microsoft Office\\root\\Office16\\WINWORD.EXE",
+    "C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE",
+    "C:\\Program Files (x86)\\Microsoft Office\\Office16\\WINWORD.EXE",
+    "C:\\Program Files\\Microsoft Office\\Office16\\WINWORD.EXE",
+    "C:\\Program Files (x86)\\Microsoft Office\\Office15\\WINWORD.EXE",
+    "C:\\Program Files\\Microsoft Office\\Office15\\WINWORD.EXE",
+    "C:\\Program Files (x86)\\Microsoft Office\\Office14\\WINWORD.EXE",
+    "C:\\Program Files\\Microsoft Office\\Office14\\WINWORD.EXE"
+  ]
+}
